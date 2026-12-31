@@ -1,2 +1,0 @@
-No project skills found.
-Try listing global skills with -g

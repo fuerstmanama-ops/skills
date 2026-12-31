@@ -1,6 +1,0 @@
-│
-◆  Installation scope
-│  ○ Project
-│  ● Global (Home directory · available across all projects)
-│  ↑/↓ to navigate • Enter: confirm
-└

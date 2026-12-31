@@ -1,2 +1,0 @@
-│
-●   Claude Code  Agent detected — installing non-interactively

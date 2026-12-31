@@ -12,7 +12,13 @@ Jeder Skill liegt in einem eigenen Ordner unter `skills/`:
 
 ```text
 skills/
-└── kurz-zusammenfassen/
+├── kurz-zusammenfassen/
+│   └── SKILL.md
+├── mein-schreibstil/
+│   └── SKILL.md
+├── team-roster/
+│   └── SKILL.md
+└── unstoppable/
     └── SKILL.md
 vorlagen/
 ├── skill-vorlage.md
@@ -78,6 +84,9 @@ Dieses Repository ist öffentlich. In Skills gehören keine persönlichen Daten 
 | Skill | Zweck |
 | --- | --- |
 | [`kurz-zusammenfassen`](skills/kurz-zusammenfassen/SKILL.md) | Beispiel-Skill: fasst einen Text in wenigen klaren Punkten zusammen |
+| [`mein-schreibstil`](skills/mein-schreibstil/SKILL.md) | Schreibt Antwortentwürfe im persönlichen Stil von Michael |
+| [`team-roster`](skills/team-roster/SKILL.md) | Beschreibt Bot-Rollen, Zuständigkeiten und wann direkt delegiert wird |
+| [`unstoppable`](skills/unstoppable/SKILL.md) | Gemeinsames Brain für Bots; braucht `brain.py` aus dem Projekt unstoppable-grokbot |
 
 ## Lizenz
 
